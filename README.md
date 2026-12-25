@@ -1,6 +1,6 @@
 ## TL;DR
 
-PhD student at [MMLab@HKU](https://mmlab.hk/), advised by [Prof. Ping Luo](http://luoping.me/) and working closely with [Dr. Chenjia Bai](https://baichenjia.github.io/). My research focuses on humanoid robot whole-body control, learning, and systems.
+PhD student at [HKU](https://www.hku.hk/en), advised by [Prof. Ping Luo](http://luoping.me/) and working closely with [Dr. Chenjia Bai](https://baichenjia.github.io/). My research focuses on humanoid robot whole-body control, learning, and systems.
 
 [![WeChat](https://img.shields.io/badge/WeChat-3B7A57?style=flat-square&logo=wechat&logoColor=white)](https://bwrooney82.github.io/assets/img/wechat.png)
 [![X](https://img.shields.io/badge/X-2F3542?style=flat-square&logo=x&logoColor=white)](https://x.com/jinrui82)
